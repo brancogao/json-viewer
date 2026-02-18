@@ -1,0 +1,6 @@
+name = "json-viewer"
+main = "src/worker.ts"
+compatibility_date = "2025-02-01"
+
+[observability]
+enabled = true

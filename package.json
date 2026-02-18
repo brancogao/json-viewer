@@ -1,0 +1,28 @@
+{
+  "name": "json-viewer",
+  "version": "1.0.0",
+  "description": "JSON Viewer & Formatter - A fast, minimalist tool for formatting, validating, and exploring JSON data",
+  "main": "src/worker.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "wrangler deploy --dry-run"
+  },
+  "keywords": [
+    "json",
+    "json viewer",
+    "json formatter",
+    "json validator",
+    "json beautifier",
+    "json minify",
+    "json parser",
+    "online json tool"
+  ],
+  "author": "Auto Company",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250109.0",
+    "typescript": "^5.7.3",
+    "wrangler": "^3.102.0"
+  }
+}
